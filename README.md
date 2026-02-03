@@ -47,7 +47,7 @@ Note Server is a lightweight web application that allows users to quickly jot do
 
 1. Start the application:
    ```bash
-   python app.py
+   python main.py
    ```
 
 2. Open your browser and navigate to:
@@ -63,7 +63,7 @@ Note Server is a lightweight web application that allows users to quickly jot do
 
 ```
 note_server/
-├── app.py                 # Main Flask application
+├── main.py                # Main Flask application
 ├── pyproject.toml         # Project configuration and dependencies
 ├── README.md              # This file
 ├── notes.db               # SQLite database (auto-created)
@@ -96,7 +96,7 @@ The application runs with the following default settings:
 - **Debug Mode**: Enabled
 - **Database Path**: `notes.db` (in the project root)
 
-To modify these settings, edit `app.py`:
+To modify these settings, edit `main.py`:
 
 ```python
 app.run(host="0.0.0.0", port=5000, debug=True)
@@ -119,7 +119,7 @@ This project is open source and available for personal and educational use.
 ## Troubleshooting
 
 ### Port 5000 is already in use
-Change the port in `app.py`:
+Change the port in `main.py`:
 ```python
 app.run(host="0.0.0.0", port=8000, debug=True)  # Change to different port
 ```
